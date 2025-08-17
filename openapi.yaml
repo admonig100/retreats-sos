@@ -1,0 +1,28 @@
+
+openapi: 3.0.3
+info:
+  title: RetreatsSos API
+  version: 2.0.0
+paths:
+  /api/status/health:
+    get:
+      summary: Health
+      responses: { '200': { description: OK } }
+  /api/reviews/{retreat_id}:
+    get: { summary: List reviews, responses: { '200': { description: OK } } }
+    post: { summary: Create review, responses: { '201': { description: Created } } }
+  /api/portal/booking/{id}:
+    get: { summary: Get booking details, responses: { '200': { description: OK } } }
+  /api/ics/portal/booking/{id}/ics:
+    get: { summary: Download ICS, responses: { '200': { description: OK } } }
+  /api/reports/meal.csv:
+    get: { summary: Meal CSV, responses: { '200': { description: OK } } }
+  /api/reports/housekeeping.csv:
+    get: { summary: Housekeeping CSV, responses: { '200': { description: OK } } }
+  /api/inventory/rooms:
+    get: { summary: List rooms, responses: { '200': { description: OK } } }
+    post: { summary: Create room, responses: { '201': { description: Created } } }
+  /api/inventory/availability:
+    get: { summary: Get availability, responses: { '200': { description: OK } } }
+  /api/pricing/compute:
+    get: { summary: Compute price, responses: { '200': { description: OK } } }
